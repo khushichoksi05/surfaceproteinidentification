@@ -1,0 +1,4 @@
+These files are for training data preparation. 
+
+1. Run the new_trainig_data.py file to determine the SURFY 0, 1, 2 classes
+2. Run the addition_hydrophobicity.py file to add the new hydrophicity feature to the training data file. 

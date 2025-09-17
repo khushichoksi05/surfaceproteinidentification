@@ -1,0 +1,5 @@
+Metrics,Crossval_Validation,Validation,Crossval_Testset,Testset
+Accuracy,0.9986394557823128,1.0,0.998780487804878,1.0
+Precision,0.9978947368421054,1.0,0.9980952380952381,1.0
+Recall,1.0,1.0,1.0,1.0
+Area under ROC curve,0.999919710959454,1.0,0.9999358974358975,1.0

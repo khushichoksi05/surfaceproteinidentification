@@ -1,0 +1,12 @@
+name: Surface_data_portal
+title: Surface_data_portal
+username: jglab
+account: jglab
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 14917739
+bundleId:
+url: https://jglab.shinyapps.io/Surface_data_portal/
+version: 1
+asMultiple: FALSE
+asStatic: FALSE

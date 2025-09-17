@@ -1,0 +1,9 @@
+<h1>Training Data Set</h1>
+<p> The aim of the program is to separate the training data into different folders</p>
+<li>Heart</li>
+<li>Lung</li>
+<li>Breast</li>
+<li>Stomach</li>
+<li>Liver</li>
+<p>This just uses the mean gravy score</p>
+<p>Will use the surfy and the sheddome databses as the positive control</p>
